@@ -1,49 +1,25 @@
 
-# COMPARACIÓN DE HERRAMIENTAS DE VIDEOCONFERENCIA
+## Resultados de las pruebas prácticas
 
-## 1. Introducción
+Las pruebas se realizaron utilizando las versiones web de las cuatro plataformas.
 
-En esta sección se realiza una comparación de Zoom, Google Meet, Microsoft Teams y Jitsi Meet, considerando sus principales características y aplicaciones en la educación universitaria y el ámbito profesional.
-
-## 2. Tabla comparativa
-
-| Característica | Zoom | Google Meet | Microsoft Teams | Jitsi Meet |
+| Función evaluada | Zoom | Google Meet | Microsoft Teams | Jitsi Meet |
 |---|---|---|---|---|
-| Videollamadas | Sí | Sí | Sí | Sí |
-| Chat | Sí | Sí | Sí | Sí |
-| Compartir pantalla | Sí | Sí | Sí | Sí |
-| Reuniones virtuales | Sí | Sí | Sí | Sí |
-| Integración con otros servicios | Sí | Sí | Sí | Sí |
-| Código abierto | No | No | No | Sí |
-| Aplicación educativa | Sí | Sí | Sí | Sí |
-| Uso profesional | Sí | Sí | Sí | Sí |
+| Ingreso a reunión | Correcto | Correcto | Correcto | Correcto |
+| Cámara | Detectada | Correcta | Correcta | Correcta |
+| Micrófono | Pendiente de confirmar | Correcto | Correcto | Correcto |
+| Sonido | Correcto | Correcto | Correcto | Correcto |
+| Compartir pantalla | No evaluado | No evaluado | No evaluado | No evaluado |
 
-## 3. Diferencias principales
+## Análisis de los resultados
 
-### Zoom
-Se caracteriza por estar orientado a reuniones virtuales y ofrecer herramientas para administrar participantes y compartir contenido.
+Google Meet, Microsoft Teams y Jitsi Meet permitieron realizar las pruebas de cámara, micrófono y sonido correctamente.
 
-### Google Meet
-Destaca por su integración con los servicios de Google y su facilidad de acceso mediante navegador.
+En Zoom se comprobó el funcionamiento de la cámara y del sonido, pero quedó pendiente confirmar el micrófono.
 
-### Microsoft Teams
-Combina videoconferencias, chat, organización de equipos y colaboración con documentos.
+Las cuatro plataformas permitieron crear o ingresar a una reunión virtual.
 
-### Jitsi Meet
-Destaca por ser un proyecto de código abierto y permitir implementaciones propias.
+## Conclusión de las pruebas
 
-## 4. Análisis comparativo
+Las herramientas evaluadas ofrecen funciones útiles para la comunicación virtual en la educación universitaria y el ámbito profesional. Sin embargo, cada una presenta características particulares que deben considerarse al momento de elegir una plataforma.
 
-Las cuatro plataformas permiten realizar videoconferencias y compartir contenido. Sin embargo, presentan diferencias en sus herramientas de colaboración, integración y administración.
-
-La selección depende de las necesidades de los usuarios, los recursos disponibles y el entorno en el que se desarrollarán las reuniones.
-
-## 5. Conclusión
-
-No existe una herramienta que sea la mejor para todas las situaciones. Cada plataforma presenta características particulares que pueden resultar útiles en la educación universitaria y el ámbito profesional.
-
-Para elegir correctamente se deben considerar la facilidad de uso, las funciones disponibles, la seguridad, la accesibilidad y las necesidades de los participantes.
-
-## 6. Evidencias
-
-Se incorporarán los resultados de las pruebas prácticas realizadas por los integrantes del grupo.
